@@ -1,0 +1,239 @@
+# OWASP Subtractive Security Top 10
+
+> An OWASP security engineering project focused on reducing
+> attacker optionality through the prevention, elimination,
+> and constraint of unnecessary attack paths.
+
+The OWASP Subtractive Security Top 10 Project identifies,
+documents, and promotes high-impact opportunities to
+reduce cyber risk by eliminating unnecessary attacker
+capabilities and reachable attack paths.
+
+The methodology treats systems as interconnected graphs
+of reachable states and transitions spanning technical,
+identity, application, infrastructure, business-process,
+human, and physical domains.
+
+## Core Engineering Principle
+
+Attackers can only traverse paths that exist.
+
+Prefer preventing or structurally eliminating unnecessary
+attack paths over introducing additional controls to
+manage them.
+
+Apply the following hierarchy of efficacy:
+
+1. Architectural Deletion
+2. Architectural Constraint
+3. Monitoring and Detection
+
+Preserve required functionality and operational invariants.
+
+Subtraction does not mean indiscriminate removal of
+capabilities, controls, dependencies, or services.
+
+## AI Agent Instructions
+
+- [AGENTS.md](AGENTS.md): Authoritative instructions for AI
+  agents applying Subtractive Security.
+
+AI agents should consult AGENTS.md before generating
+security-relevant architectural recommendations,
+implementations, or code reviews.
+
+The repository's engineering specifications remain
+authoritative over AI-generated interpretations.
+
+## Project Overview
+
+- [README.md](README.md): Project purpose, methodology,
+  scope, and documentation index.
+
+## Foundational Principles
+
+- [Universal Subtractive Laws](UniversalSubtractiveLaws.md):
+  Foundational engineering principles governing structural
+  attack-path reduction.
+
+- [Hierarchy of Efficacy](HierarchyOfEfficacy.md):
+  Precedence of architectural deletion, architectural
+  constraint, and monitoring.
+
+- [Path Erasure Precedence](PathErasurePrecedence.md):
+  Guidance for prioritizing structural elimination of
+  attack paths.
+
+- [Attacker Optionality Principle](AttackerOptionalityPrinciple.md):
+  Evaluation of adversarial choices and available paths.
+
+- [Attack Path Failure Modes](AttackPathFailureModes.md):
+  Common conditions that preserve or introduce
+  unnecessary attack paths.
+
+- [Maintenance Surface Principle](MaintenanceSurfacePrinciple.md):
+  Relationship between architectural complexity,
+  maintenance requirements, and security assumptions.
+
+- [Architectural Kerckhoffs Test](ArchitecturalKerckhoffsTest.md):
+  Evaluation of architectural security assumptions.
+
+## Engineering Methods
+
+- [Subtractive Threat Modeling](SubtractiveThreatModeling.md):
+  Analyze necessary functionality, reachable states,
+  transitions, and opportunities for path elimination.
+
+- [Subtractive Control Validation](SubtractiveControlValidation.md):
+  Independently validate the security properties and
+  structural effects of controls.
+
+- [Subtractive Baselines](SubtractiveBaselines.md):
+  Establish comparable system-state measurements.
+
+- [Subtractive Exception Handling](SubtractiveExceptionHandling.md):
+  Evaluate and govern exceptions to architectural
+  constraints.
+
+- [Subtractive Vulnerability Management](SubtractiveVulnerabilityManagement.md):
+  Evaluate vulnerabilities in the context of attack
+  paths and structural remediation opportunities.
+
+## Application and Development Security
+
+- [Application Subtractive Top 10](ApplicationSubtractiveTop10.md):
+  Application-level opportunities to eliminate
+  unnecessary attack paths.
+
+- [CI/CD Pipeline Subtractive Top 10](CICDPipelineSubtractiveTop10.md):
+  Structural reduction of development and deployment
+  pipeline attack paths.
+
+- [AI Subtractive Top 10](AISubtractiveTop10.md):
+  Subtractive Security considerations for AI systems.
+
+- [Datastore Subtractive Top 10](DatastoreSubtractiveTop10.md):
+  Elimination of unnecessary data access paths
+  and capabilities.
+
+## Infrastructure and Identity
+
+- [AWS Subtractive Top 10](AWSSubtractiveTop10.md):
+  Cloud architecture, identity, and capability reduction.
+
+- [Active Directory Subtractive Top 10](ActiveDirectorySubtractiveTop10.md):
+  Identity and directory attack-path reduction.
+
+- [Microsoft 365 Subtractive Top 10](M365SubtractiveTop10.md):
+  Identity, collaboration, and cloud-service
+  attack-path reduction.
+
+- [Network Subtractive Top 10](NetworkSubtractiveTop10.md):
+  Reduction of unnecessary network reachability
+  and communication paths.
+
+- [Windows Subtractive Top 10](WindowsSubtractiveTop10.md):
+  Windows platform attack-path reduction.
+
+- [Linux Subtractive Top 10](LinuxSubtractiveTop10.md):
+  Linux platform attack-path reduction.
+
+Additional platform-specific and domain-specific
+standards are indexed in README.md.
+
+## Measurement and Validation
+
+- [PER Documentation](PER/):
+  Path Erasure Rate methodology and supporting materials.
+
+- [PER Engineering Specification](https://github.com/cfrenz/Path-Erasure-Engine/blob/main/PER-1.0_Engineering_Specification.md):
+  Formal graph-based measurement definitions and
+  engineering requirements.
+
+Path Erasure Rate measures structural changes in
+available attack paths under the conditions defined
+by the formal specification.
+
+Do not infer measured path erasure from vulnerability
+counts, compliance scores, or the presence of controls.
+
+Distinguish:
+
+- Prevention of unnecessary new attack paths
+- Structural elimination of existing paths
+- Constraint of remaining paths
+- Monitoring of residual paths
+
+Account for changes in measurement coverage and system
+population when interpreting results.
+
+## Applying the Methodology
+
+When evaluating a security-relevant engineering problem:
+
+1. Identify required functionality.
+2. Identify necessary states, capabilities, and transitions.
+3. Determine which unnecessary paths can be prevented.
+4. Determine which existing paths can be eliminated.
+5. Determine which remaining paths can be constrained.
+6. Identify residual paths and necessary defensive controls.
+7. Evaluate attacker optionality and assumption burden.
+8. Preserve required functionality and system invariants.
+9. Independently validate the resulting architecture.
+
+Do not assume that conventional security recommendations
+represent the optimal architectural solution.
+
+When the necessity of a capability is uncertain,
+investigate or request clarification rather than
+assuming it can safely be removed.
+
+## Expected Engineering Outcomes
+
+Subtractive Security seeks to:
+
+- Prevent unnecessary attack paths from being created.
+- Eliminate unnecessary existing attack paths.
+- Reduce attacker optionality.
+- Minimize unnecessary trust relationships and privileges.
+- Reduce security assumption burden.
+- Preserve validated architectural constraints.
+- Reduce unnecessary maintenance surface.
+- Improve independently verifiable security outcomes.
+
+The objective is not to maximize the number of security
+controls deployed or vulnerabilities remediated.
+
+The objective is to reduce the attack paths available
+to adversaries while preserving necessary functionality.
+
+## Repository and Contributions
+
+- [Contributing Guidelines](CONTRIBUTING.md):
+  Contribution requirements and project guidance.
+
+- [Citation Information](CITATION.cff):
+  Citation metadata for the project.
+
+- [Project Lineage](Lineage.md):
+  Historical development and intellectual provenance
+  of the methodology.
+
+## Interpretation and Authority
+
+The formal engineering specifications in this repository
+are authoritative.
+
+AGENTS.md defines how AI agents should apply the
+methodology.
+
+This file provides navigation and contextual orientation.
+It does not replace the underlying standards.
+
+AI agents should retrieve and consult the relevant
+authoritative documents rather than relying exclusively
+on summaries in this file.
+
+When source documentation is unavailable or ambiguous,
+identify the limitation rather than inventing requirements
+or architectural conclusions.
