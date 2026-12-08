@@ -276,6 +276,19 @@ From a graph-theoretic perspective, the project focuses on reducing adversary re
 
 The objective is to reduce the number of paths capable of composing into material business impact. Recommendations are selected based on their potential to eliminate or materially constrain attacker paths rather than their popularity, compliance value, or operational visibility.
 
+## AI Agent Integration (Experimental)
+
+The OWASP Subtractive Security project provides experimental, machine-readable instructions for integrating its engineering methodology into AI-assisted development workflows.
+
+These resources help AI agents apply Subtractive Security principles during architectural design, code generation, threat modeling, and security review.
+
+- **[AGENTS.md](AGENTS.md):** Vendor-neutral instructions establishing Subtractive Security reasoning principles and engineering requirements.
+- **[llms.txt](llms.txt):** AI-readable navigation index for the project's authoritative specifications.
+- **[SKILL.md](SKILL.md):** Reusable Claude skill implementing the methodology as an engineering workflow.
+
+These resources are currently versioned as proof-of-concept implementations and may evolve as AI agent specifications mature.
+
+The project's formal engineering standards remain authoritative. AI-generated recommendations and implementations should be independently validated.
 
 ## Contributing
 
